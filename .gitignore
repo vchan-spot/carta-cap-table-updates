@@ -1,0 +1,7 @@
+# Never commit real cap-table data (PII / confidential equity holdings)
+*.xlsx
+*.xls
+recalc/
+__pycache__/
+*.pyc
+.DS_Store
